@@ -1,0 +1,422 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f4f8; /* Açıq, gözə xoş gələn mavi-boz arxaplan */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    padding: 20px 10px;
+    line-height: 1.6;
+}
+
+.contract-wrapper {
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contract-container {
+    background-color: #fff;
+    width: 100%;
+    padding: 40px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08); /* Daha dərin və premium kölgə */
+    border-radius: 8px;
+    position: relative;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+    position: relative;
+    padding-top: 10px;
+}
+
+.handwritten {
+    font-family: 'Caveat', cursive, Arial, sans-serif;
+    font-size: 1.5rem;
+    color: #c0392b; /* Qırmızı "möhür" və ya mürəkkəb effekti */
+    font-weight: bold;
+}
+
+.top-right {
+    position: absolute;
+    top: -10px;
+    right: 0;
+}
+
+h1 {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #2980b9; /* Gözəl oxunaqlı mavi rəng */
+}
+
+.contract-no {
+    font-weight: bold;
+    text-align: left;
+    margin-bottom: 20px;
+    color: #7f8c8d; /* Açıq boz */
+}
+
+.section {
+    margin-bottom: 25px;
+}
+
+.section h2 {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #2c3e50;
+    border-left: 4px solid #e67e22; /* Narıncı cizgi ilə başlığa diqqət çəkmə */
+    padding-left: 10px;
+    background-color: #fff9f2; /* Çox incə isti arxaplan */
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-radius: 0 4px 4px 0;
+}
+
+.section p {
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+    text-align: justify;
+}
+
+.section p strong {
+    color: #2980b9; /* Mətn daxili vacib sözləri vurğulamaq üçün mavi rəng */
+}
+
+/* Cədvəl Dizaynları */
+.contract-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+    overflow: hidden;
+    border-radius: 6px; /* Cədvəl kənarlarının yüngül oval edilməsi */
+    box-shadow: 0 0 0 1px #dee2e6;
+}
+
+.contract-table th, .contract-table td {
+    border: 1px solid #dee2e6;
+    padding: 10px 12px;
+    font-size: 0.95rem;
+}
+
+.contract-table th {
+    background-color: #2980b9; /* Cədvəl başlıqlarına mavi rəng */
+    color: #ffffff; /* Ağ mətn */
+    text-align: left;
+    font-weight: bold;
+}
+
+.table-title {
+    background-color: #1f618d !important; /* Əsas cədvəl başlığı üçün daha tünd mavi */
+    color: white;
+    text-align: center !important;
+}
+
+.contract-table .label {
+    font-weight: bold;
+    width: 35%;
+    background-color: #f7f9fa; 
+    color: #d35400; /* Sol tərəfdəki etiketlər üçün xoş narıncı-qəhvəyi ton */
+}
+
+.text-center th, .text-center td {
+    text-align: center;
+}
+
+/* Alt qism - İmzalar */
+.footer-signatures {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.signature-box {
+    width: 45%;
+    position: relative;
+}
+
+.signature-line {
+    border-bottom: 1.5px dashed #bdc3c7;
+    width: 100%;
+    margin-top: 40px;
+}
+
+.stamp {
+    font-size: 0.85rem;
+    color: #555;
+    background-color: #fcfcfc;
+    border: 1px solid #eee;
+    padding: 15px;
+    border-radius: 6px;
+    border-top: 3px solid #2980b9; /* Vurğulama məqsədli */
+}
+
+.stamp p {
+    margin-bottom: 3px;
+}
+
+.stamp p:first-child {
+    font-size: 0.95rem;
+    font-weight: bold;
+    color: #2980b9;
+}
+
+/* Tab keçidləri animasiyası */
+.tab-content {
+    display: none;
+    animation: fadeIn 0.4s ease;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.pagination-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    margin-top: 25px;
+    margin-bottom: 30px;
+    width: 100%;
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    border-top: 4px solid #e67e22; /* Narıncı üst rəngiylə diqqət cəlb edir */
+}
+
+.pagination-btn {
+    padding: 8px 14px;
+    border: 1px solid #dce1e6;
+    background: #f8f9fa;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    color: #5d6d7e;
+    transition: all 0.2s ease-in-out;
+    min-width: 40px;
+}
+
+.pagination-btn:hover {
+    background: #e67e22; /* Hover-də narıncı rəng alır */
+    color: white;
+    border-color: #e67e22;
+}
+
+.pagination-btn.active {
+    background: #2980b9; /* Aktiv tab üçün Mavi rəng */
+    color: white;
+    border-color: #2980b9;
+    box-shadow: 0 3px 8px rgba(41, 128, 185, 0.4);
+}
+
+/* RESPONSIVE (Mobil Layout) CSS */
+@media screen and (max-width: 600px) {
+    .contract-container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 1.1rem;
+    }
+    
+    .pagination-container {
+        gap: 5px;
+        padding: 10px;
+    }
+    
+    .pagination-btn {
+        padding: 6px 10px;
+        font-size: 0.85rem;
+        min-width: 35px;
+    }
+
+    /* Normal cədvəli mobildə bloklara çeviririk */
+    .contract-table, 
+    .contract-table thead, 
+    .contract-table tbody, 
+    .contract-table th, 
+    .contract-table td, 
+    .contract-table tr { 
+        display: block; 
+    }
+
+    .contract-table thead tr { 
+        position: absolute;
+        top: -9999px;
+        left: -9999px;
+    }
+
+    .contract-table tr { 
+        border: 1px solid #ccc; 
+        margin-bottom: 10px; 
+        border-radius: 6px;
+        overflow: hidden;
+    }
+    
+    .contract-table td { 
+        border: none;
+        border-bottom: 1px solid #eee; 
+        position: relative;
+        text-align: left !important;
+        font-size: 0.9rem;
+    }
+    
+    /* Etiketləri xüsusi rəngləyirik */
+    .contract-table td.label {
+        width: 100%;
+        background-color: #e2e2e2;
+        border-bottom: 1px solid #ccc;
+        position: static;
+        padding-left: 12px;
+        color: #d35400;
+    }
+    
+    .responsive-mobile-label td {
+        padding-top: 30px;
+    }
+    
+    .responsive-mobile-label td::before {
+        content: attr(data-label);
+        position: absolute;
+        top: 8px;
+        left: 12px;
+        font-weight: bold;
+        color: #2980b9;
+        font-size: 0.8rem;
+    }
+    
+    .footer-signatures {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .signature-box {
+        width: 100%;
+    }
+}
+
+/* ===== PRINT / PDF STYLES ===== */
+@media print {
+    /* Arxa plan rənglərini qoru */
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        color-adjust: exact !important;
+    }
+
+    body {
+        background: white !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    /* Bütün tabları göstər */
+    .tab-content {
+        display: block !important;
+        opacity: 1 !important;
+        animation: none !important;
+        transform: none !important;
+    }
+
+    /* Gizlədilməli elementlər */
+    .download-container,
+    .pagination-container {
+        display: none !important;
+    }
+
+    /* Konteyner stilləri */
+    .contract-wrapper {
+        max-width: 100% !important;
+        width: 100% !important;
+    }
+
+    .contract-container {
+        box-shadow: none !important;
+        padding: 20px !important;
+    }
+
+    .header {
+        box-shadow: none !important;
+    }
+
+    /* Səhifə kəsilmə qaydaları — brauzerin öz mühərriki bunu DÜZGÜN tətbiq edir */
+    p, li, tr, blockquote {
+        page-break-inside: avoid;
+        break-inside: avoid;
+        orphans: 3;
+        widows: 3;
+    }
+
+    h1, h2, h3 {
+        page-break-after: avoid;
+        break-after: avoid;
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+
+    .section {
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+
+    table {
+        page-break-inside: auto;
+    }
+    
+    tr {
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+
+    .footer-signatures {
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+
+    .summary-container {
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+
+    /* Kölgələri sil, kağız üçün lazım deyil */
+    * {
+        box-shadow: none !important;
+    }
+
+    /* Cədvəl başlıqları rənglərini saxla */
+    .contract-table th {
+        background-color: #2980b9 !important;
+        color: #ffffff !important;
+    }
+
+    .table-title {
+        background-color: #1f618d !important;
+        color: white !important;
+    }
+
+    .contract-table .label {
+        background-color: #f7f9fa !important;
+    }
+
+    .section h2 {
+        border-left: 4px solid #e67e22 !important;
+        background-color: #fff9f2 !important;
+    }
+}
